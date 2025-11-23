@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f3f4f6;
+}
+
+.navbar {
+  width: 100%;
+  padding: 15px 30px;
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.navbar-title {
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Menu Toggle (Hamburger Icon) */
+.menu-toggle {
+  cursor: pointer;
+}
+
+.menu-toggle i {
+  font-size: 26px;
+  padding: 10px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.menu-toggle i:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.1) rotate(3deg);
+}
+
+.dropdownMenu {
+  position: absolute;
+  background-color: white;
+  color: black;
+  padding: 15px 5px;
+  right: 0;
+  top: 76px;
+  width: 250px;
+   height: calc(100vh - 70px); 
+  overflow-y: auto;
+  opacity: 0;
+  transform: translateX(0%);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.dropdownMenu.active {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.dropdownMenu ul {
+  list-style: none;
+}
+
+.dropdownMenu li {
+  margin: 10px 0;
+}
+
+.dropdownMenu a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.dropdownMenu a:hover {
+  color: #6a11cb;
+}
+
+.mainContent {
+  background-color: #ff4d4d;
+  width: 100%;
+  height: calc(100vh - 70px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.mainContent h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.mainContent p {
+  font-size: 18px;
+}
+
+@media (max-width: 600px) {
+  .navbar-title {
+    font-size: 16px;
+  }
+
+  .menu-toggle i {
+    font-size: 22px;
+  }
+
+  .dropdownMenu {
+    top: 50px;
+    right: 15px;
+    width: 200px;
+  }
+
+  .mainContent h1 {
+    font-size: 28px;
+  }
+
+  .mainContent p {
+    font-size: 16px;
+  }
+}
